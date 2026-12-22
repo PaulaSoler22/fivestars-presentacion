@@ -1,14 +1,14 @@
 # Plantilla Maestra — Presentaciones de Simuladores CompanyGame
 
-> **Five Stars (estado 2026-12-22):** deck armado solo con el manual (`assets/MU_Fivestars.pdf`,
-> «documento provisional»), sin acceso a la plataforma. Faltan las 16 capturas de Cuadro de Mando
-> (slide 13: `cm-capacidad`, `cm-costes-carta`, `cm-atractivo`, `cm-plantilla`, `cm-ingresos`,
-> `cm-resultados`, `cm-informe-etapa`, `cm-valor`) y Decisiones (slide 15: `dec-estrategia`, `dec-local`,
-> `dec-decoracion`, `dec-carta`, `dec-platos-estrella`, `dec-operaciones`, `dec-puestos`, `dec-ingresos`),
-> todas `.jpg`. Cada `<img>` tiene un `onerror` que muestra el aviso «Captura pendiente»: basta guardar el
-> archivo en `assets/`. Los pasos se dedujeron del manual: al capturar, confirmar nombres y orden de las
-> pantallas reales y ajustar los paneles. Paleta: azul de la plataforma #1D6587 + dorado del logo #E0A526.
-> Nivel «3 y 4» tomado de la cartelera (por confirmar).
+> **Five Stars (estado 2026-12-22):** capturas reales tomadas del demo (accesstest.simuladores.org, motor
+> WebRender; menú Despacho · Etapa 1 [Estrategia `1102`, Local `1103`, Carta `1104`, Platos estrella `1105`,
+> Informe `1106`] · Etapa 2 [Operaciones `1109`, Ingresos `1110`, Resultados `1113`, Evaluación `1114`];
+> pestañas `verTexto('bN','60')`). Deck de **24 slides**: Cuadro de Mando = las 8 pestañas de Evaluación
+> (`cm-*.jpg`) y, tras la divisoria de Decisiones, un slide de pasos por apartado (slides 15–21, `dec-*.jpg`).
+> Generador: `Downloads\herramientas-capturas\fivestars-capturas.py`. Paleta dorada de la plataforma
+> #A68A0D (oscuro #7A6509) + etiquetas «Por qué» en #3A342B. La plataforma tiene **2 etapas** (Diseño y
+> Planificación), no 3 como el manual provisional; mantenimiento 0,75–5 %. Nivel «3 y 4» (cartelera) por confirmar.
+> No pulsar «Guardar datos», «Recalcular», «Solicitar feedback del chef» ni «Finalizar Etapa» (autoguardado).
 
 > **Esta carpeta es una PLANTILLA.** Para una presentación nueva, cópiala completa,
 > renómbrala (p. ej. `businessglobal-presentacion/`) y rellena los slides variables.
